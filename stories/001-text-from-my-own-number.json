@@ -1,0 +1,16 @@
+{
+  "title": "The Text From My Own Number",
+  "buzz_end": true,
+  "lines": [
+    {"text": "At 3 a.m., I got a text from my own number."},
+    {"text": "I live alone. My phone was in my hand."},
+    {"text": "It said: Don't turn on the light.", "phone": "Don't turn on the light."},
+    {"text": "I told myself it was a glitch. Then a second message came in."},
+    {"text": "It is standing next to your bed. It hasn't noticed you're awake.", "phone": "It is standing next to your bed. It hasn't noticed you're awake."},
+    {"text": "My hands were shaking. I typed: Who is this?", "phone": "Who is this?"},
+    {"text": "The answer came instantly.", "phone": "You. Five minutes from now. I didn't listen either."},
+    {"text": "You. Five minutes from now. I didn't listen either."},
+    {"text": "I didn't move. I didn't breathe."},
+    {"text": "Then, from the dark beside my bed, I heard a second phone buzz."}
+  ]
+}
